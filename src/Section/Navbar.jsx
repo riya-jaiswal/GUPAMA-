@@ -1,6 +1,7 @@
-import React from 'react';
+import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
+import logo from "../assets/Gupama Logo/PNG/GUPAMA HOME TOWN INDIA PRIVATE LIMITED (3).png"
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -14,13 +15,12 @@ function Navbar() {
   ];
 
   return (
-    <nav className="w-full bg-white shadow-md fixed top-0 left-0 z-50">
-      <div className="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-8 py-4">
+    <nav className="w-full fixed top-0 left-0 z-50 bg-white shadow-md">
+      <div className="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-8 py-3">
         
         {/* Logo */}
         <div className="flex items-center space-x-2">
-          <img src="/assets/logo.png" alt="Logo" className="h-10" />
-          <span className="text-xl sm:text-2xl font-bold text-blue-800">ANOVA</span>
+            <img src={logo} className="w-36 h-16"/>
         </div>
 
         {/* Desktop Menu */}
@@ -45,7 +45,7 @@ function Navbar() {
         <div className="hidden md:block">
           <NavLink
             to="/add-property"
-            className="px-4 lg:px-6 py-2 rounded-md bg-blue-800 text-white text-sm lg:text-base font-semibold hover:bg-blue-900 transition"
+            className="px-5 py-2 rounded-md bg-blue-800 text-white text-sm lg:text-base font-semibold hover:bg-blue-900 transition"
           >
             Add Property
           </NavLink>
